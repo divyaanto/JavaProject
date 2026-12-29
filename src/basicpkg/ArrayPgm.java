@@ -16,5 +16,3 @@ for(int i=0;i<4;i++)//4is no.of elements in array
 	}
 
 }
-//String[]fruits ={"grapes","","",""}
-//for(int i=0;i<fruits.length;i++)
